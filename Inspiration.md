@@ -1,0 +1,5 @@
+The project, this time, gets inspired by the [**Social Media RWD Template**](https://www.w3schools.com/w3css/tryw3css_templates_social.htm#) by [_W3SCHOOLS_](https://www.w3schools.com/default.asp). I wish to express my deepest thank to _W3SCHOOLS_ Team for creating the whole website which has been helping me a lot with my learning and coding progress in general, and simply this template in particular; without any of them, this project can hardly come to life.
+
+And what keep me moving forward, are the urge to show people the person I am, things I've accomplished,... and the rightful act of making contribution to the open source. Personally, these 2 above are the main reasons why I've made this far and am willing to move further. Not only I love computer, I love coding, I love technology, but I also got decent motivations to work and create new stuffs.
+
+See also [Purpose of this Project](https://github.com/giangvdm15/portfolioAsSocialMedia/wiki/Purpose-of-this-Project)
