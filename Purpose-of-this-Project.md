@@ -1,0 +1,9 @@
+This is truly a relatively small front-end project, but actually, at least to me, it serves quite many purposes than it seems to.
+
+**Firstly**, is the answer to the question "What does a personal portfolio do?". I want to build a webpage, where I provide various information and details of mine, especially those which can hardly be included in a resume. Employers, or anyone, can view it and know more about me: who I am, what I do,...
+
+**Secondly**, is practicing (coding, and designing) - the best way to learn new things and even master any. Yes, I am a beginner, so I guess I should start building things more and more. I think this is a good start, it should not be too difficult but challenging enough to learn many things while completing.
+
+**Thirdly**, is for good deed. I've always remembered the five tips Mr. Quincy Larson - _teacher at freeCodeCamp_ (he would like people to call him that way) - gave on [How to teach yourself code](https://www.youtube.com/watch?v=qZKvZzRynLE&t=632s), and one of which is: "Contribute to the open source". Clearly this project is not an excellent one, there are bunch of them out there which people can even get for free, and they would look way better than mine; but I believe what I am doing, is the right thing and is helpful to the community.
+
+And **finally**, the fourth reason why I'm conducting this project, is because I'm re-working on the second _freeCodeCamp front-end project_. No this is not my first attempt to do it, yes I'm using the word "re-work". The last time I completed the project, it was a disaster: I did not invest enough time on it, my skills were totally trash, and thus the outcome, it looks horrible. So I decided to do it again as I cannot accept the latest product. And I'm pretty sure I'm doing well this time.
