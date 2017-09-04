@@ -1,0 +1,5 @@
+This particular project, or just a bunch codes, is of beginner difficulty. However, as you can see, it took quite a long time to complete.
+Questions that are likely to be put up, are "Why must it took so long, while it is so easy?", "Are you that dumb? You already learned to code for like years and now it takes you a century to finish this easy stuff.",...
+Well, first of all, I have to say, currently, when I was conducting this project, I was a beginner coder, who was also a student who were in the middle of tons of things, from studying everything, completing academic assignments to working as a QA Tester intern for a outsourcing company. That consumed a significant portion of my active time in a day, therefore I had too little spare time to work on my own project.
+That should explains the complete time of this project. Hopefully you guys would understand that, and would always be there to support me.
+Thank you!
